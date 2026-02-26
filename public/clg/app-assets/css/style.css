@@ -1,0 +1,12 @@
+.logo-img{
+	width:35px !important;
+}
+.logo-img img{
+	max-height: 50px;
+	margin-left: -10px;
+}
+/* nav style*/
+.nav-name{
+ 	text-align: center; 
+ 	margin-left: 0px;
+}
